@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_OTHER",
+  "summary": "PHP scraper using curl-impersonate to bypass Cloudflare WAF",
+  "updatedAt": "2026-06-27T03:17:25.232062500Z"
+}
